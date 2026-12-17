@@ -4422,6 +4422,350 @@
                 "rank": 10
               }
             ]
+          },
+          {
+            "date": "2026-11-22",
+            "label": "Nov 22, 2026",
+            "standings": [
+              {
+                "name": "David",
+                "wins": 14,
+                "losses": 7,
+                "pushes": 0,
+                "p_value": 0.10657627658459459,
+                "rank": 1
+              },
+              {
+                "name": "Arun",
+                "wins": 13,
+                "losses": 11,
+                "pushes": 0,
+                "p_value": 0.3658002203988261,
+                "rank": 2
+              },
+              {
+                "name": "Michael",
+                "wins": 11,
+                "losses": 9,
+                "pushes": 0,
+                "p_value": 0.42665917778671963,
+                "rank": 3
+              },
+              {
+                "name": "Kunal",
+                "wins": 9,
+                "losses": 10,
+                "pushes": 0,
+                "p_value": 0.6828651950617493,
+                "rank": 4
+              },
+              {
+                "name": "Caleb",
+                "wins": 9,
+                "losses": 11,
+                "pushes": 0,
+                "p_value": 0.7464236078191492,
+                "rank": 5
+              },
+              {
+                "name": "Daniel",
+                "wins": 7,
+                "losses": 11,
+                "pushes": 0,
+                "p_value": 0.7674835911681066,
+                "rank": 6
+              },
+              {
+                "name": "Cristian",
+                "wins": 10,
+                "losses": 10,
+                "pushes": 0,
+                "p_value": 0.7812308775521642,
+                "rank": 7
+              },
+              {
+                "name": "Ben",
+                "wins": 9,
+                "losses": 11,
+                "pushes": 1,
+                "p_value": 0.800474215900876,
+                "rank": 8
+              },
+              {
+                "name": "Ryan",
+                "wins": 9,
+                "losses": 11,
+                "pushes": 1,
+                "p_value": 0.860369430197649,
+                "rank": 9
+              },
+              {
+                "name": "Kyle",
+                "wins": 7,
+                "losses": 14,
+                "pushes": 0,
+                "p_value": 0.9654345842124966,
+                "rank": 10
+              }
+            ]
+          },
+          {
+            "date": "2026-11-29",
+            "label": "Nov 29, 2026",
+            "standings": [
+              {
+                "name": "David",
+                "wins": 15,
+                "losses": 8,
+                "pushes": 0,
+                "p_value": 0.12087744007292939,
+                "rank": 1
+              },
+              {
+                "name": "Arun",
+                "wins": 14,
+                "losses": 13,
+                "pushes": 0,
+                "p_value": 0.4333442717525314,
+                "rank": 2
+              },
+              {
+                "name": "Michael",
+                "wins": 12,
+                "losses": 10,
+                "pushes": 0,
+                "p_value": 0.43620768532311555,
+                "rank": 3
+              },
+              {
+                "name": "Kunal",
+                "wins": 11,
+                "losses": 10,
+                "pushes": 0,
+                "p_value": 0.5193925508220097,
+                "rank": 4
+              },
+              {
+                "name": "Daniel",
+                "wins": 9,
+                "losses": 11,
+                "pushes": 0,
+                "p_value": 0.6080183990919457,
+                "rank": 5
+              },
+              {
+                "name": "Caleb",
+                "wins": 10,
+                "losses": 12,
+                "pushes": 0,
+                "p_value": 0.7426921938060045,
+                "rank": 6
+              },
+              {
+                "name": "Cristian",
+                "wins": 11,
+                "losses": 10,
+                "pushes": 1,
+                "p_value": 0.8012914734546,
+                "rank": 7
+              },
+              {
+                "name": "Ben",
+                "wins": 9,
+                "losses": 11,
+                "pushes": 2,
+                "p_value": 0.8512083291266876,
+                "rank": 8
+              },
+              {
+                "name": "Ryan",
+                "wins": 10,
+                "losses": 12,
+                "pushes": 1,
+                "p_value": 0.8542586981879069,
+                "rank": 9
+              },
+              {
+                "name": "Kyle",
+                "wins": 8,
+                "losses": 15,
+                "pushes": 0,
+                "p_value": 0.9608408242482854,
+                "rank": 10
+              }
+            ]
+          },
+          {
+            "date": "2026-12-06",
+            "label": "Dec 6, 2026",
+            "standings": [
+              {
+                "name": "David",
+                "wins": 16,
+                "losses": 9,
+                "pushes": 0,
+                "p_value": 0.13446384324208713,
+                "rank": 1
+              },
+              {
+                "name": "Michael",
+                "wins": 14,
+                "losses": 10,
+                "pushes": 0,
+                "p_value": 0.29226734614556854,
+                "rank": 2
+              },
+              {
+                "name": "Kunal",
+                "wins": 13,
+                "losses": 10,
+                "pushes": 0,
+                "p_value": 0.3600456401312328,
+                "rank": 3
+              },
+              {
+                "name": "Arun",
+                "wins": 16,
+                "losses": 14,
+                "pushes": 0,
+                "p_value": 0.3830494158659494,
+                "rank": 4
+              },
+              {
+                "name": "Daniel",
+                "wins": 10,
+                "losses": 11,
+                "pushes": 0,
+                "p_value": 0.5241949494814759,
+                "rank": 5
+              },
+              {
+                "name": "Caleb",
+                "wins": 11,
+                "losses": 13,
+                "pushes": 0,
+                "p_value": 0.7405372648072837,
+                "rank": 6
+              },
+              {
+                "name": "Cristian",
+                "wins": 13,
+                "losses": 11,
+                "pushes": 1,
+                "p_value": 0.7429982051727384,
+                "rank": 7
+              },
+              {
+                "name": "Ben",
+                "wins": 10,
+                "losses": 11,
+                "pushes": 2,
+                "p_value": 0.7958598372764181,
+                "rank": 8
+              },
+              {
+                "name": "Kyle",
+                "wins": 10,
+                "losses": 15,
+                "pushes": 0,
+                "p_value": 0.9044298273174514,
+                "rank": 9
+              },
+              {
+                "name": "Ryan",
+                "wins": 10,
+                "losses": 14,
+                "pushes": 1,
+                "p_value": 0.9235275662958455,
+                "rank": 10
+              }
+            ]
+          },
+          {
+            "date": "2026-12-13",
+            "label": "Dec 13, 2026",
+            "standings": [
+              {
+                "name": "David",
+                "wins": 16,
+                "losses": 10,
+                "pushes": 0,
+                "p_value": 0.1906633144250467,
+                "rank": 1
+              },
+              {
+                "name": "Michael",
+                "wins": 14,
+                "losses": 10,
+                "pushes": 0,
+                "p_value": 0.29226734614556854,
+                "rank": 2
+              },
+              {
+                "name": "Kunal",
+                "wins": 13,
+                "losses": 11,
+                "pushes": 0,
+                "p_value": 0.4437986626953343,
+                "rank": 3
+              },
+              {
+                "name": "Arun",
+                "wins": 16,
+                "losses": 15,
+                "pushes": 0,
+                "p_value": 0.4579329375728623,
+                "rank": 4
+              },
+              {
+                "name": "Daniel",
+                "wins": 10,
+                "losses": 12,
+                "pushes": 0,
+                "p_value": 0.6215574623556657,
+                "rank": 5
+              },
+              {
+                "name": "Cristian",
+                "wins": 14,
+                "losses": 12,
+                "pushes": 1,
+                "p_value": 0.7454854049193629,
+                "rank": 6
+              },
+              {
+                "name": "Caleb",
+                "wins": 11,
+                "losses": 14,
+                "pushes": 0,
+                "p_value": 0.8101174552376406,
+                "rank": 7
+              },
+              {
+                "name": "Ben",
+                "wins": 10,
+                "losses": 12,
+                "pushes": 2,
+                "p_value": 0.8443161395870925,
+                "rank": 8
+              },
+              {
+                "name": "Ryan",
+                "wins": 11,
+                "losses": 14,
+                "pushes": 1,
+                "p_value": 0.8933200388384496,
+                "rank": 9
+              },
+              {
+                "name": "Kyle",
+                "wins": 10,
+                "losses": 16,
+                "pushes": 0,
+                "p_value": 0.93110223296013,
+                "rank": 10
+              }
+            ]
           }
         ],
         "nfl": [
@@ -5195,6 +5539,350 @@
                 "losses": 6,
                 "pushes": 1,
                 "p_value": 0.9758391464686543,
+                "rank": 10
+              }
+            ]
+          },
+          {
+            "date": "2026-11-22",
+            "label": "Nov 22, 2026",
+            "standings": [
+              {
+                "name": "David",
+                "wins": 8,
+                "losses": 2,
+                "pushes": 0,
+                "p_value": 0.054659289788732614,
+                "rank": 1
+              },
+              {
+                "name": "Arun",
+                "wins": 7,
+                "losses": 3,
+                "pushes": 0,
+                "p_value": 0.13045711448992034,
+                "rank": 2
+              },
+              {
+                "name": "Kunal",
+                "wins": 7,
+                "losses": 3,
+                "pushes": 0,
+                "p_value": 0.15150636517373048,
+                "rank": 3
+              },
+              {
+                "name": "Ben",
+                "wins": 5,
+                "losses": 5,
+                "pushes": 0,
+                "p_value": 0.5485600107153713,
+                "rank": 4
+              },
+              {
+                "name": "Caleb",
+                "wins": 5,
+                "losses": 5,
+                "pushes": 0,
+                "p_value": 0.5608337411064969,
+                "rank": 5
+              },
+              {
+                "name": "Daniel",
+                "wins": 4,
+                "losses": 6,
+                "pushes": 0,
+                "p_value": 0.6901056789529214,
+                "rank": 6
+              },
+              {
+                "name": "Cristian",
+                "wins": 5,
+                "losses": 5,
+                "pushes": 0,
+                "p_value": 0.6997495292491146,
+                "rank": 7
+              },
+              {
+                "name": "Michael",
+                "wins": 4,
+                "losses": 6,
+                "pushes": 0,
+                "p_value": 0.8069492918091847,
+                "rank": 8
+              },
+              {
+                "name": "Kyle",
+                "wins": 3,
+                "losses": 7,
+                "pushes": 0,
+                "p_value": 0.9319702694198395,
+                "rank": 9
+              },
+              {
+                "name": "Ryan",
+                "wins": 2,
+                "losses": 7,
+                "pushes": 1,
+                "p_value": 0.9869438613535667,
+                "rank": 10
+              }
+            ]
+          },
+          {
+            "date": "2026-11-29",
+            "label": "Nov 29, 2026",
+            "standings": [
+              {
+                "name": "David",
+                "wins": 9,
+                "losses": 2,
+                "pushes": 0,
+                "p_value": 0.03391334314735782,
+                "rank": 1
+              },
+              {
+                "name": "Arun",
+                "wins": 8,
+                "losses": 3,
+                "pushes": 0,
+                "p_value": 0.08528087696264511,
+                "rank": 2
+              },
+              {
+                "name": "Kunal",
+                "wins": 8,
+                "losses": 3,
+                "pushes": 0,
+                "p_value": 0.1021041734092922,
+                "rank": 3
+              },
+              {
+                "name": "Daniel",
+                "wins": 5,
+                "losses": 6,
+                "pushes": 0,
+                "p_value": 0.5803911082767792,
+                "rank": 4
+              },
+              {
+                "name": "Ben",
+                "wins": 5,
+                "losses": 5,
+                "pushes": 1,
+                "p_value": 0.660795053108939,
+                "rank": 5
+              },
+              {
+                "name": "Caleb",
+                "wins": 5,
+                "losses": 6,
+                "pushes": 0,
+                "p_value": 0.6723959223014172,
+                "rank": 6
+              },
+              {
+                "name": "Cristian",
+                "wins": 5,
+                "losses": 5,
+                "pushes": 1,
+                "p_value": 0.792745835107837,
+                "rank": 7
+              },
+              {
+                "name": "Michael",
+                "wins": 4,
+                "losses": 7,
+                "pushes": 0,
+                "p_value": 0.8711306888525195,
+                "rank": 8
+              },
+              {
+                "name": "Kyle",
+                "wins": 4,
+                "losses": 7,
+                "pushes": 0,
+                "p_value": 0.8753065835346421,
+                "rank": 9
+              },
+              {
+                "name": "Ryan",
+                "wins": 3,
+                "losses": 7,
+                "pushes": 1,
+                "p_value": 0.9666784229841178,
+                "rank": 10
+              }
+            ]
+          },
+          {
+            "date": "2026-12-06",
+            "label": "Dec 6, 2026",
+            "standings": [
+              {
+                "name": "Arun",
+                "wins": 9,
+                "losses": 3,
+                "pushes": 0,
+                "p_value": 0.05553659989802649,
+                "rank": 1
+              },
+              {
+                "name": "Kunal",
+                "wins": 9,
+                "losses": 3,
+                "pushes": 0,
+                "p_value": 0.06784760808157844,
+                "rank": 2
+              },
+              {
+                "name": "David",
+                "wins": 9,
+                "losses": 3,
+                "pushes": 0,
+                "p_value": 0.07547179429936136,
+                "rank": 3
+              },
+              {
+                "name": "Daniel",
+                "wins": 6,
+                "losses": 6,
+                "pushes": 0,
+                "p_value": 0.47179085169185786,
+                "rank": 4
+              },
+              {
+                "name": "Ben",
+                "wins": 6,
+                "losses": 5,
+                "pushes": 1,
+                "p_value": 0.5551766887340714,
+                "rank": 5
+              },
+              {
+                "name": "Cristian",
+                "wins": 6,
+                "losses": 5,
+                "pushes": 1,
+                "p_value": 0.719737748842832,
+                "rank": 6
+              },
+              {
+                "name": "Caleb",
+                "wins": 5,
+                "losses": 7,
+                "pushes": 0,
+                "p_value": 0.7643881866779726,
+                "rank": 7
+              },
+              {
+                "name": "Michael",
+                "wins": 5,
+                "losses": 7,
+                "pushes": 0,
+                "p_value": 0.7921333553614074,
+                "rank": 8
+              },
+              {
+                "name": "Kyle",
+                "wins": 5,
+                "losses": 7,
+                "pushes": 0,
+                "p_value": 0.7958140619225065,
+                "rank": 9
+              },
+              {
+                "name": "Ryan",
+                "wins": 3,
+                "losses": 8,
+                "pushes": 1,
+                "p_value": 0.980241211371553,
+                "rank": 10
+              }
+            ]
+          },
+          {
+            "date": "2026-12-13",
+            "label": "Dec 13, 2026",
+            "standings": [
+              {
+                "name": "Arun",
+                "wins": 9,
+                "losses": 4,
+                "pushes": 0,
+                "p_value": 0.10726757926171611,
+                "rank": 1
+              },
+              {
+                "name": "Kunal",
+                "wins": 9,
+                "losses": 4,
+                "pushes": 0,
+                "p_value": 0.12651932377167466,
+                "rank": 2
+              },
+              {
+                "name": "David",
+                "wins": 9,
+                "losses": 4,
+                "pushes": 0,
+                "p_value": 0.1394942155414871,
+                "rank": 3
+              },
+              {
+                "name": "Daniel",
+                "wins": 6,
+                "losses": 7,
+                "pushes": 0,
+                "p_value": 0.5984061237701295,
+                "rank": 4
+              },
+              {
+                "name": "Ben",
+                "wins": 6,
+                "losses": 6,
+                "pushes": 1,
+                "p_value": 0.6561261541522369,
+                "rank": 5
+              },
+              {
+                "name": "Cristian",
+                "wins": 7,
+                "losses": 6,
+                "pushes": 1,
+                "p_value": 0.7205543956939644,
+                "rank": 6
+              },
+              {
+                "name": "Michael",
+                "wins": 5,
+                "losses": 7,
+                "pushes": 0,
+                "p_value": 0.7921333553614074,
+                "rank": 7
+              },
+              {
+                "name": "Caleb",
+                "wins": 5,
+                "losses": 8,
+                "pushes": 0,
+                "p_value": 0.8489265826132126,
+                "rank": 8
+              },
+              {
+                "name": "Kyle",
+                "wins": 5,
+                "losses": 8,
+                "pushes": 0,
+                "p_value": 0.8589123567402359,
+                "rank": 9
+              },
+              {
+                "name": "Ryan",
+                "wins": 4,
+                "losses": 8,
+                "pushes": 1,
+                "p_value": 0.9602855061792995,
                 "rank": 10
               }
             ]
@@ -6057,6 +6745,264 @@
                 "losses": 7,
                 "pushes": 0,
                 "p_value": 0.9865500898089878,
+                "rank": 10
+              }
+            ]
+          },
+          {
+            "date": "2026-11-21",
+            "label": "Nov 21, 2026",
+            "standings": [
+              {
+                "name": "Michael",
+                "wins": 7,
+                "losses": 3,
+                "pushes": 0,
+                "p_value": 0.13052921663263356,
+                "rank": 1
+              },
+              {
+                "name": "Ryan",
+                "wins": 7,
+                "losses": 4,
+                "pushes": 0,
+                "p_value": 0.2637883708438658,
+                "rank": 2
+              },
+              {
+                "name": "David",
+                "wins": 6,
+                "losses": 5,
+                "pushes": 0,
+                "p_value": 0.43088081722414795,
+                "rank": 3
+              },
+              {
+                "name": "Daniel",
+                "wins": 3,
+                "losses": 5,
+                "pushes": 0,
+                "p_value": 0.693138341771282,
+                "rank": 4
+              },
+              {
+                "name": "Arun",
+                "wins": 6,
+                "losses": 8,
+                "pushes": 0,
+                "p_value": 0.7012053838733748,
+                "rank": 5
+              },
+              {
+                "name": "Cristian",
+                "wins": 5,
+                "losses": 5,
+                "pushes": 0,
+                "p_value": 0.7120757549491903,
+                "rank": 6
+              },
+              {
+                "name": "Caleb",
+                "wins": 4,
+                "losses": 6,
+                "pushes": 0,
+                "p_value": 0.7770574584441902,
+                "rank": 7
+              },
+              {
+                "name": "Ben",
+                "wins": 4,
+                "losses": 6,
+                "pushes": 1,
+                "p_value": 0.847882279929167,
+                "rank": 8
+              },
+              {
+                "name": "Kyle",
+                "wins": 4,
+                "losses": 7,
+                "pushes": 0,
+                "p_value": 0.8488112492373237,
+                "rank": 9
+              },
+              {
+                "name": "Kunal",
+                "wins": 2,
+                "losses": 7,
+                "pushes": 0,
+                "p_value": 0.9613918969505519,
+                "rank": 10
+              }
+            ]
+          },
+          {
+            "date": "2026-11-28",
+            "label": "Nov 28, 2026",
+            "standings": [
+              {
+                "name": "Michael",
+                "wins": 8,
+                "losses": 3,
+                "pushes": 0,
+                "p_value": 0.08660743156230298,
+                "rank": 1
+              },
+              {
+                "name": "Ryan",
+                "wins": 7,
+                "losses": 5,
+                "pushes": 0,
+                "p_value": 0.3771520532706335,
+                "rank": 2
+              },
+              {
+                "name": "David",
+                "wins": 6,
+                "losses": 6,
+                "pushes": 0,
+                "p_value": 0.5483562142954039,
+                "rank": 3
+              },
+              {
+                "name": "Daniel",
+                "wins": 4,
+                "losses": 5,
+                "pushes": 0,
+                "p_value": 0.5677801393806748,
+                "rank": 4
+              },
+              {
+                "name": "Cristian",
+                "wins": 6,
+                "losses": 5,
+                "pushes": 0,
+                "p_value": 0.6430061832014904,
+                "rank": 5
+              },
+              {
+                "name": "Caleb",
+                "wins": 5,
+                "losses": 6,
+                "pushes": 0,
+                "p_value": 0.6759429490450002,
+                "rank": 6
+              },
+              {
+                "name": "Arun",
+                "wins": 6,
+                "losses": 10,
+                "pushes": 0,
+                "p_value": 0.8277027020322056,
+                "rank": 7
+              },
+              {
+                "name": "Ben",
+                "wins": 4,
+                "losses": 6,
+                "pushes": 1,
+                "p_value": 0.847882279929167,
+                "rank": 8
+              },
+              {
+                "name": "Kyle",
+                "wins": 4,
+                "losses": 8,
+                "pushes": 0,
+                "p_value": 0.899997095430834,
+                "rank": 9
+              },
+              {
+                "name": "Kunal",
+                "wins": 3,
+                "losses": 7,
+                "pushes": 0,
+                "p_value": 0.9166976845339777,
+                "rank": 10
+              }
+            ]
+          },
+          {
+            "date": "2026-12-05",
+            "label": "Dec 5, 2026",
+            "standings": [
+              {
+                "name": "Michael",
+                "wins": 9,
+                "losses": 3,
+                "pushes": 0,
+                "p_value": 0.05599055762579469,
+                "rank": 1
+              },
+              {
+                "name": "David",
+                "wins": 7,
+                "losses": 6,
+                "pushes": 0,
+                "p_value": 0.44644701827565136,
+                "rank": 2
+              },
+              {
+                "name": "Ryan",
+                "wins": 7,
+                "losses": 6,
+                "pushes": 0,
+                "p_value": 0.49416668162290733,
+                "rank": 3
+              },
+              {
+                "name": "Daniel",
+                "wins": 4,
+                "losses": 5,
+                "pushes": 0,
+                "p_value": 0.5677801393806748,
+                "rank": 4
+              },
+              {
+                "name": "Caleb",
+                "wins": 6,
+                "losses": 6,
+                "pushes": 0,
+                "p_value": 0.5704742934067413,
+                "rank": 5
+              },
+              {
+                "name": "Cristian",
+                "wins": 7,
+                "losses": 6,
+                "pushes": 0,
+                "p_value": 0.6326498817466906,
+                "rank": 6
+              },
+              {
+                "name": "Arun",
+                "wins": 7,
+                "losses": 11,
+                "pushes": 0,
+                "p_value": 0.8261175412817727,
+                "rank": 7
+              },
+              {
+                "name": "Kyle",
+                "wins": 5,
+                "losses": 8,
+                "pushes": 0,
+                "p_value": 0.8373924893976272,
+                "rank": 8
+              },
+              {
+                "name": "Kunal",
+                "wins": 4,
+                "losses": 7,
+                "pushes": 0,
+                "p_value": 0.8460846883719821,
+                "rank": 9
+              },
+              {
+                "name": "Ben",
+                "wins": 4,
+                "losses": 6,
+                "pushes": 1,
+                "p_value": 0.847882279929167,
                 "rank": 10
               }
             ]
@@ -8318,6 +9264,382 @@
               "rank": 11
             }
           ]
+        },
+        {
+          "date": "2026-11-22",
+          "label": "Nov 22, 2026",
+          "standings": [
+            {
+              "name": "David",
+              "wins": 14,
+              "losses": 7,
+              "pushes": 0,
+              "p_value": 0.10657627658459459,
+              "rank": 1
+            },
+            {
+              "name": "Arun",
+              "wins": 28,
+              "losses": 27,
+              "pushes": 0,
+              "p_value": 0.3867778001542813,
+              "rank": 2
+            },
+            {
+              "name": "Ananya",
+              "wins": 15,
+              "losses": 9,
+              "pushes": 1,
+              "p_value": 0.45878778939016385,
+              "rank": 3
+            },
+            {
+              "name": "Michael",
+              "wins": 24,
+              "losses": 22,
+              "pushes": 0,
+              "p_value": 0.6169469714392223,
+              "rank": 4
+            },
+            {
+              "name": "Daniel",
+              "wins": 20,
+              "losses": 22,
+              "pushes": 0,
+              "p_value": 0.6975699976421889,
+              "rank": 5
+            },
+            {
+              "name": "Ryan",
+              "wins": 22,
+              "losses": 21,
+              "pushes": 1,
+              "p_value": 0.7203357735812862,
+              "rank": 6
+            },
+            {
+              "name": "Ben",
+              "wins": 23,
+              "losses": 24,
+              "pushes": 1,
+              "p_value": 0.7915526251952809,
+              "rank": 7
+            },
+            {
+              "name": "Kunal",
+              "wins": 21,
+              "losses": 24,
+              "pushes": 0,
+              "p_value": 0.8403556405721576,
+              "rank": 8
+            },
+            {
+              "name": "Kyle",
+              "wins": 21,
+              "losses": 25,
+              "pushes": 1,
+              "p_value": 0.8934863070346482,
+              "rank": 9
+            },
+            {
+              "name": "Caleb",
+              "wins": 19,
+              "losses": 25,
+              "pushes": 0,
+              "p_value": 0.9252198551563818,
+              "rank": 10
+            },
+            {
+              "name": "Cristian",
+              "wins": 21,
+              "losses": 24,
+              "pushes": 0,
+              "p_value": 0.9636069943067198,
+              "rank": 11
+            }
+          ]
+        },
+        {
+          "date": "2026-11-29",
+          "label": "Nov 29, 2026",
+          "standings": [
+            {
+              "name": "David",
+              "wins": 15,
+              "losses": 8,
+              "pushes": 0,
+              "p_value": 0.12087744007292939,
+              "rank": 1
+            },
+            {
+              "name": "Arun",
+              "wins": 29,
+              "losses": 29,
+              "pushes": 0,
+              "p_value": 0.4319729266922631,
+              "rank": 2
+            },
+            {
+              "name": "Ananya",
+              "wins": 15,
+              "losses": 9,
+              "pushes": 1,
+              "p_value": 0.45878778939016385,
+              "rank": 3
+            },
+            {
+              "name": "Daniel",
+              "wins": 22,
+              "losses": 22,
+              "pushes": 0,
+              "p_value": 0.5865248991129838,
+              "rank": 4
+            },
+            {
+              "name": "Michael",
+              "wins": 25,
+              "losses": 23,
+              "pushes": 0,
+              "p_value": 0.6187613701677233,
+              "rank": 5
+            },
+            {
+              "name": "Ryan",
+              "wins": 23,
+              "losses": 22,
+              "pushes": 1,
+              "p_value": 0.7207510877233312,
+              "rank": 6
+            },
+            {
+              "name": "Kunal",
+              "wins": 23,
+              "losses": 24,
+              "pushes": 0,
+              "p_value": 0.7578184762082951,
+              "rank": 7
+            },
+            {
+              "name": "Ben",
+              "wins": 23,
+              "losses": 24,
+              "pushes": 2,
+              "p_value": 0.8291625676496771,
+              "rank": 8
+            },
+            {
+              "name": "Kyle",
+              "wins": 22,
+              "losses": 26,
+              "pushes": 1,
+              "p_value": 0.8916004768741461,
+              "rank": 9
+            },
+            {
+              "name": "Caleb",
+              "wins": 20,
+              "losses": 26,
+              "pushes": 0,
+              "p_value": 0.9225159208500057,
+              "rank": 10
+            },
+            {
+              "name": "Cristian",
+              "wins": 22,
+              "losses": 24,
+              "pushes": 1,
+              "p_value": 0.9662773914600804,
+              "rank": 11
+            }
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "label": "Dec 6, 2026",
+          "standings": [
+            {
+              "name": "David",
+              "wins": 16,
+              "losses": 9,
+              "pushes": 0,
+              "p_value": 0.13446384324208713,
+              "rank": 1
+            },
+            {
+              "name": "Arun",
+              "wins": 31,
+              "losses": 30,
+              "pushes": 0,
+              "p_value": 0.39526526016507146,
+              "rank": 2
+            },
+            {
+              "name": "Ananya",
+              "wins": 15,
+              "losses": 9,
+              "pushes": 1,
+              "p_value": 0.45878778939016385,
+              "rank": 3
+            },
+            {
+              "name": "Michael",
+              "wins": 27,
+              "losses": 23,
+              "pushes": 0,
+              "p_value": 0.5076989052702695,
+              "rank": 4
+            },
+            {
+              "name": "Daniel",
+              "wins": 23,
+              "losses": 22,
+              "pushes": 0,
+              "p_value": 0.5288159234303186,
+              "rank": 5
+            },
+            {
+              "name": "Kunal",
+              "wins": 25,
+              "losses": 24,
+              "pushes": 0,
+              "p_value": 0.656941366233111,
+              "rank": 6
+            },
+            {
+              "name": "Ben",
+              "wins": 24,
+              "losses": 24,
+              "pushes": 2,
+              "p_value": 0.7907342566016062,
+              "rank": 7
+            },
+            {
+              "name": "Ryan",
+              "wins": 23,
+              "losses": 24,
+              "pushes": 1,
+              "p_value": 0.8091556834840243,
+              "rank": 8
+            },
+            {
+              "name": "Kyle",
+              "wins": 24,
+              "losses": 26,
+              "pushes": 1,
+              "p_value": 0.826534188521923,
+              "rank": 9
+            },
+            {
+              "name": "Caleb",
+              "wins": 21,
+              "losses": 27,
+              "pushes": 0,
+              "p_value": 0.9202486949800418,
+              "rank": 10
+            },
+            {
+              "name": "Cristian",
+              "wins": 24,
+              "losses": 25,
+              "pushes": 1,
+              "p_value": 0.952685248739608,
+              "rank": 11
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "label": "Dec 13, 2026",
+          "standings": [
+            {
+              "name": "David",
+              "wins": 16,
+              "losses": 10,
+              "pushes": 0,
+              "p_value": 0.1906633144250467,
+              "rank": 1
+            },
+            {
+              "name": "Arun",
+              "wins": 31,
+              "losses": 31,
+              "pushes": 0,
+              "p_value": 0.44871383492514294,
+              "rank": 2
+            },
+            {
+              "name": "Ananya",
+              "wins": 15,
+              "losses": 9,
+              "pushes": 1,
+              "p_value": 0.45878778939016385,
+              "rank": 3
+            },
+            {
+              "name": "Michael",
+              "wins": 27,
+              "losses": 23,
+              "pushes": 0,
+              "p_value": 0.5076989052702695,
+              "rank": 4
+            },
+            {
+              "name": "Daniel",
+              "wins": 23,
+              "losses": 23,
+              "pushes": 0,
+              "p_value": 0.5975056463474433,
+              "rank": 5
+            },
+            {
+              "name": "Kunal",
+              "wins": 25,
+              "losses": 25,
+              "pushes": 0,
+              "p_value": 0.7078594639710211,
+              "rank": 6
+            },
+            {
+              "name": "Ryan",
+              "wins": 24,
+              "losses": 24,
+              "pushes": 1,
+              "p_value": 0.7735288586656617,
+              "rank": 7
+            },
+            {
+              "name": "Ben",
+              "wins": 24,
+              "losses": 25,
+              "pushes": 2,
+              "p_value": 0.8267752017539292,
+              "rank": 8
+            },
+            {
+              "name": "Kyle",
+              "wins": 24,
+              "losses": 27,
+              "pushes": 1,
+              "p_value": 0.8588884332847075,
+              "rank": 9
+            },
+            {
+              "name": "Caleb",
+              "wins": 21,
+              "losses": 28,
+              "pushes": 0,
+              "p_value": 0.9418831777726147,
+              "rank": 10
+            },
+            {
+              "name": "Cristian",
+              "wins": 25,
+              "losses": 26,
+              "pushes": 1,
+              "p_value": 0.9517664789709191,
+              "rank": 11
+            }
+          ]
         }
       ],
       "nfl": [
@@ -10370,6 +11692,382 @@
               "rank": 11
             }
           ]
+        },
+        {
+          "date": "2026-11-22",
+          "label": "Nov 22, 2026",
+          "standings": [
+            {
+              "name": "David",
+              "wins": 8,
+              "losses": 2,
+              "pushes": 0,
+              "p_value": 0.054659289788732614,
+              "rank": 1
+            },
+            {
+              "name": "Arun",
+              "wins": 15,
+              "losses": 9,
+              "pushes": 0,
+              "p_value": 0.10944282112245707,
+              "rank": 2
+            },
+            {
+              "name": "Ananya",
+              "wins": 10,
+              "losses": 4,
+              "pushes": 0,
+              "p_value": 0.153255756198526,
+              "rank": 3
+            },
+            {
+              "name": "Ben",
+              "wins": 15,
+              "losses": 9,
+              "pushes": 0,
+              "p_value": 0.19241640532076462,
+              "rank": 4
+            },
+            {
+              "name": "Kunal",
+              "wins": 14,
+              "losses": 10,
+              "pushes": 0,
+              "p_value": 0.35715254777238326,
+              "rank": 5
+            },
+            {
+              "name": "Daniel",
+              "wins": 12,
+              "losses": 12,
+              "pushes": 0,
+              "p_value": 0.6162718118149774,
+              "rank": 6
+            },
+            {
+              "name": "Ryan",
+              "wins": 10,
+              "losses": 12,
+              "pushes": 1,
+              "p_value": 0.872345684323024,
+              "rank": 7
+            },
+            {
+              "name": "Caleb",
+              "wins": 10,
+              "losses": 14,
+              "pushes": 0,
+              "p_value": 0.9035546785289946,
+              "rank": 8
+            },
+            {
+              "name": "Cristian",
+              "wins": 11,
+              "losses": 13,
+              "pushes": 0,
+              "p_value": 0.9115318706691008,
+              "rank": 9
+            },
+            {
+              "name": "Michael",
+              "wins": 10,
+              "losses": 14,
+              "pushes": 0,
+              "p_value": 0.9275881921268206,
+              "rank": 10
+            },
+            {
+              "name": "Kyle",
+              "wins": 9,
+              "losses": 14,
+              "pushes": 1,
+              "p_value": 0.9543873778286691,
+              "rank": 11
+            }
+          ]
+        },
+        {
+          "date": "2026-11-29",
+          "label": "Nov 29, 2026",
+          "standings": [
+            {
+              "name": "David",
+              "wins": 9,
+              "losses": 2,
+              "pushes": 0,
+              "p_value": 0.03391334314735782,
+              "rank": 1
+            },
+            {
+              "name": "Arun",
+              "wins": 16,
+              "losses": 9,
+              "pushes": 0,
+              "p_value": 0.0801410042673419,
+              "rank": 2
+            },
+            {
+              "name": "Ananya",
+              "wins": 10,
+              "losses": 4,
+              "pushes": 0,
+              "p_value": 0.153255756198526,
+              "rank": 3
+            },
+            {
+              "name": "Ben",
+              "wins": 15,
+              "losses": 9,
+              "pushes": 1,
+              "p_value": 0.25936599127550225,
+              "rank": 4
+            },
+            {
+              "name": "Kunal",
+              "wins": 15,
+              "losses": 10,
+              "pushes": 0,
+              "p_value": 0.29192433388486216,
+              "rank": 5
+            },
+            {
+              "name": "Daniel",
+              "wins": 13,
+              "losses": 12,
+              "pushes": 0,
+              "p_value": 0.5405285689485314,
+              "rank": 6
+            },
+            {
+              "name": "Ryan",
+              "wins": 11,
+              "losses": 12,
+              "pushes": 1,
+              "p_value": 0.8221213065661273,
+              "rank": 7
+            },
+            {
+              "name": "Kyle",
+              "wins": 10,
+              "losses": 14,
+              "pushes": 1,
+              "p_value": 0.9290595209875812,
+              "rank": 8
+            },
+            {
+              "name": "Caleb",
+              "wins": 10,
+              "losses": 15,
+              "pushes": 0,
+              "p_value": 0.9309791450203984,
+              "rank": 9
+            },
+            {
+              "name": "Cristian",
+              "wins": 11,
+              "losses": 13,
+              "pushes": 1,
+              "p_value": 0.9380085513633437,
+              "rank": 10
+            },
+            {
+              "name": "Michael",
+              "wins": 10,
+              "losses": 15,
+              "pushes": 0,
+              "p_value": 0.9491194882958889,
+              "rank": 11
+            }
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "label": "Dec 6, 2026",
+          "standings": [
+            {
+              "name": "Arun",
+              "wins": 17,
+              "losses": 9,
+              "pushes": 0,
+              "p_value": 0.058486213839207865,
+              "rank": 1
+            },
+            {
+              "name": "David",
+              "wins": 9,
+              "losses": 3,
+              "pushes": 0,
+              "p_value": 0.07547179429936136,
+              "rank": 2
+            },
+            {
+              "name": "Ananya",
+              "wins": 10,
+              "losses": 4,
+              "pushes": 0,
+              "p_value": 0.153255756198526,
+              "rank": 3
+            },
+            {
+              "name": "Ben",
+              "wins": 16,
+              "losses": 9,
+              "pushes": 1,
+              "p_value": 0.2069470518492058,
+              "rank": 4
+            },
+            {
+              "name": "Kunal",
+              "wins": 16,
+              "losses": 10,
+              "pushes": 0,
+              "p_value": 0.23527876501193284,
+              "rank": 5
+            },
+            {
+              "name": "Daniel",
+              "wins": 14,
+              "losses": 12,
+              "pushes": 0,
+              "p_value": 0.46481205035498363,
+              "rank": 6
+            },
+            {
+              "name": "Ryan",
+              "wins": 11,
+              "losses": 13,
+              "pushes": 1,
+              "p_value": 0.8663813898067294,
+              "rank": 7
+            },
+            {
+              "name": "Kyle",
+              "wins": 11,
+              "losses": 14,
+              "pushes": 1,
+              "p_value": 0.893442467336354,
+              "rank": 8
+            },
+            {
+              "name": "Cristian",
+              "wins": 12,
+              "losses": 13,
+              "pushes": 1,
+              "p_value": 0.9143914510650721,
+              "rank": 9
+            },
+            {
+              "name": "Michael",
+              "wins": 11,
+              "losses": 15,
+              "pushes": 0,
+              "p_value": 0.921212923493482,
+              "rank": 10
+            },
+            {
+              "name": "Caleb",
+              "wins": 10,
+              "losses": 16,
+              "pushes": 0,
+              "p_value": 0.9515418502635682,
+              "rank": 11
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "label": "Dec 13, 2026",
+          "standings": [
+            {
+              "name": "Arun",
+              "wins": 17,
+              "losses": 10,
+              "pushes": 0,
+              "p_value": 0.09104296802819875,
+              "rank": 1
+            },
+            {
+              "name": "David",
+              "wins": 9,
+              "losses": 4,
+              "pushes": 0,
+              "p_value": 0.1394942155414871,
+              "rank": 2
+            },
+            {
+              "name": "Ananya",
+              "wins": 10,
+              "losses": 4,
+              "pushes": 0,
+              "p_value": 0.153255756198526,
+              "rank": 3
+            },
+            {
+              "name": "Ben",
+              "wins": 16,
+              "losses": 10,
+              "pushes": 1,
+              "p_value": 0.27128871003996363,
+              "rank": 4
+            },
+            {
+              "name": "Kunal",
+              "wins": 16,
+              "losses": 11,
+              "pushes": 0,
+              "p_value": 0.30581077909236215,
+              "rank": 5
+            },
+            {
+              "name": "Daniel",
+              "wins": 14,
+              "losses": 13,
+              "pushes": 0,
+              "p_value": 0.5560468045299114,
+              "rank": 6
+            },
+            {
+              "name": "Ryan",
+              "wins": 12,
+              "losses": 13,
+              "pushes": 1,
+              "p_value": 0.824257486556829,
+              "rank": 7
+            },
+            {
+              "name": "Cristian",
+              "wins": 13,
+              "losses": 14,
+              "pushes": 1,
+              "p_value": 0.9116018261403965,
+              "rank": 8
+            },
+            {
+              "name": "Michael",
+              "wins": 11,
+              "losses": 15,
+              "pushes": 0,
+              "p_value": 0.921212923493482,
+              "rank": 9
+            },
+            {
+              "name": "Kyle",
+              "wins": 11,
+              "losses": 15,
+              "pushes": 1,
+              "p_value": 0.9223680269246647,
+              "rank": 10
+            },
+            {
+              "name": "Caleb",
+              "wins": 10,
+              "losses": 17,
+              "pushes": 0,
+              "p_value": 0.9692926434368458,
+              "rank": 11
+            }
+          ]
         }
       ],
       "cfb": [
@@ -12341,6 +14039,288 @@
               "losses": 14,
               "pushes": 0,
               "p_value": 0.9818463314237892,
+              "rank": 11
+            }
+          ]
+        },
+        {
+          "date": "2026-11-21",
+          "label": "Nov 21, 2026",
+          "standings": [
+            {
+              "name": "Michael",
+              "wins": 14,
+              "losses": 8,
+              "pushes": 0,
+              "p_value": 0.1400608259108532,
+              "rank": 1
+            },
+            {
+              "name": "Ryan",
+              "wins": 12,
+              "losses": 9,
+              "pushes": 0,
+              "p_value": 0.3635359158775736,
+              "rank": 2
+            },
+            {
+              "name": "David",
+              "wins": 6,
+              "losses": 5,
+              "pushes": 0,
+              "p_value": 0.43088081722414795,
+              "rank": 3
+            },
+            {
+              "name": "Kyle",
+              "wins": 12,
+              "losses": 11,
+              "pushes": 0,
+              "p_value": 0.5196776770154925,
+              "rank": 4
+            },
+            {
+              "name": "Daniel",
+              "wins": 8,
+              "losses": 10,
+              "pushes": 0,
+              "p_value": 0.6695820704126907,
+              "rank": 5
+            },
+            {
+              "name": "Caleb",
+              "wins": 9,
+              "losses": 11,
+              "pushes": 0,
+              "p_value": 0.7561526789324582,
+              "rank": 6
+            },
+            {
+              "name": "Arun",
+              "wins": 13,
+              "losses": 18,
+              "pushes": 0,
+              "p_value": 0.7628375345442562,
+              "rank": 7
+            },
+            {
+              "name": "Ananya",
+              "wins": 5,
+              "losses": 5,
+              "pushes": 1,
+              "p_value": 0.8500158314325245,
+              "rank": 8
+            },
+            {
+              "name": "Cristian",
+              "wins": 10,
+              "losses": 11,
+              "pushes": 0,
+              "p_value": 0.8776968138722834,
+              "rank": 9
+            },
+            {
+              "name": "Kunal",
+              "wins": 7,
+              "losses": 14,
+              "pushes": 0,
+              "p_value": 0.96708198288342,
+              "rank": 10
+            },
+            {
+              "name": "Ben",
+              "wins": 8,
+              "losses": 15,
+              "pushes": 1,
+              "p_value": 0.9779560769333139,
+              "rank": 11
+            }
+          ]
+        },
+        {
+          "date": "2026-11-28",
+          "label": "Nov 28, 2026",
+          "standings": [
+            {
+              "name": "Michael",
+              "wins": 15,
+              "losses": 8,
+              "pushes": 0,
+              "p_value": 0.10429464752514839,
+              "rank": 1
+            },
+            {
+              "name": "Ryan",
+              "wins": 12,
+              "losses": 10,
+              "pushes": 0,
+              "p_value": 0.45141981336603565,
+              "rank": 2
+            },
+            {
+              "name": "David",
+              "wins": 6,
+              "losses": 6,
+              "pushes": 0,
+              "p_value": 0.5483562142954039,
+              "rank": 3
+            },
+            {
+              "name": "Daniel",
+              "wins": 9,
+              "losses": 10,
+              "pushes": 0,
+              "p_value": 0.5841677938106031,
+              "rank": 4
+            },
+            {
+              "name": "Kyle",
+              "wins": 12,
+              "losses": 12,
+              "pushes": 0,
+              "p_value": 0.6012506551368075,
+              "rank": 5
+            },
+            {
+              "name": "Caleb",
+              "wins": 10,
+              "losses": 11,
+              "pushes": 0,
+              "p_value": 0.6828045491143746,
+              "rank": 6
+            },
+            {
+              "name": "Arun",
+              "wins": 13,
+              "losses": 20,
+              "pushes": 0,
+              "p_value": 0.8448022379681296,
+              "rank": 7
+            },
+            {
+              "name": "Cristian",
+              "wins": 11,
+              "losses": 11,
+              "pushes": 0,
+              "p_value": 0.8448915818093932,
+              "rank": 8
+            },
+            {
+              "name": "Ananya",
+              "wins": 5,
+              "losses": 5,
+              "pushes": 1,
+              "p_value": 0.8500158314325245,
+              "rank": 9
+            },
+            {
+              "name": "Kunal",
+              "wins": 8,
+              "losses": 14,
+              "pushes": 0,
+              "p_value": 0.9447435786776722,
+              "rank": 10
+            },
+            {
+              "name": "Ben",
+              "wins": 8,
+              "losses": 15,
+              "pushes": 1,
+              "p_value": 0.9779560769333139,
+              "rank": 11
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "label": "Dec 5, 2026",
+          "standings": [
+            {
+              "name": "Michael",
+              "wins": 16,
+              "losses": 8,
+              "pushes": 0,
+              "p_value": 0.07612056275112769,
+              "rank": 1
+            },
+            {
+              "name": "David",
+              "wins": 7,
+              "losses": 6,
+              "pushes": 0,
+              "p_value": 0.44644701827565136,
+              "rank": 2
+            },
+            {
+              "name": "Kyle",
+              "wins": 13,
+              "losses": 12,
+              "pushes": 0,
+              "p_value": 0.5273938485805253,
+              "rank": 3
+            },
+            {
+              "name": "Ryan",
+              "wins": 12,
+              "losses": 11,
+              "pushes": 0,
+              "p_value": 0.5395107316796556,
+              "rank": 4
+            },
+            {
+              "name": "Daniel",
+              "wins": 9,
+              "losses": 10,
+              "pushes": 0,
+              "p_value": 0.5841677938106031,
+              "rank": 5
+            },
+            {
+              "name": "Caleb",
+              "wins": 11,
+              "losses": 11,
+              "pushes": 0,
+              "p_value": 0.6056950048187065,
+              "rank": 6
+            },
+            {
+              "name": "Cristian",
+              "wins": 12,
+              "losses": 12,
+              "pushes": 0,
+              "p_value": 0.8347926078729313,
+              "rank": 7
+            },
+            {
+              "name": "Arun",
+              "wins": 14,
+              "losses": 21,
+              "pushes": 0,
+              "p_value": 0.845772895706806,
+              "rank": 8
+            },
+            {
+              "name": "Ananya",
+              "wins": 5,
+              "losses": 5,
+              "pushes": 1,
+              "p_value": 0.8500158314325245,
+              "rank": 9
+            },
+            {
+              "name": "Kunal",
+              "wins": 9,
+              "losses": 14,
+              "pushes": 0,
+              "p_value": 0.9111094620384308,
+              "rank": 10
+            },
+            {
+              "name": "Ben",
+              "wins": 8,
+              "losses": 15,
+              "pushes": 1,
+              "p_value": 0.9779560769333139,
               "rank": 11
             }
           ]
